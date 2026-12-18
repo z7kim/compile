@@ -334,11 +334,10 @@ namespace SYBO.Subway.Info
 				CharacterId.princekclone,
 				new Model
 				{
-					name = "CHARACTERS_PRINCE_K",
+					name = "Prince K Clone",
 					modelName = "princekclone",
 					unlockType = PurchaseData.UnlockType.Coins,
 					Price = 980000,
-					missionTargetKey = MissionTarget.HavePrinceK,
 					isNewInThisUpdate = false,
 					hasOnlineSettings = false
 				}
